@@ -139,8 +139,8 @@ For signals:
 
 - Cumulative IC table
 - Possibly quantile plots
-- Active portfolio backtest
-- Summary statistic tables
+- Active portfolio backtest, for monthly, weekly, and daily rebalancing, both long-only and not long-only
+- Summary statistic tables (from the package, esp. turnover, drawdown, factor exposures, etc)
 - Other useful tables and plots
 
 Possible items:
